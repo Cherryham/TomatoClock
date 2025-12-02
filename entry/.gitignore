@@ -1,0 +1,15 @@
+/node_modules
+/oh_modules
+/.preview
+/build
+/.cxx
+/.test
+# HarmonyOS 本地数据库（不要提交！）
+*.db
+*.db-shm
+*.db-wal
+
+# DevEco 编译产物
+/build/
+/.preview/
+/hvigor/
