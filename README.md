@@ -40,4 +40,4 @@ src/
 
 ---
 
-Made with ❤️ using HarmonyOS | [License: MIT]
+Made with ❤️ using HarmonyOS | [License: ZAFU]
