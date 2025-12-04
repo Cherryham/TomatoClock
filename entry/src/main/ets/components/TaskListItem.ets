@@ -66,7 +66,7 @@ export struct TaskListItem {
 
         // 番茄计时按钮
         if (!this.task.completed) {
-          Image($r('app.media.icon_tomato'))
+          Image($r('app.media.icon_pomodoro'))
             .width(24)
             .height(24)
             .onClick(() => {
